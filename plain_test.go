@@ -4,8 +4,6 @@ import (
 	"bytes"
 	"errors"
 	"testing"
-
-	"github.com/emersion/go-sasl"
 )
 
 func TestNewPlainClient(t *testing.T) {

@@ -3,8 +3,6 @@ package sasl_test
 import (
 	"bytes"
 	"testing"
-
-	"github.com/emersion/go-sasl"
 )
 
 func TestNewOAuthBearerClientNoHostOrPort(t *testing.T) {
